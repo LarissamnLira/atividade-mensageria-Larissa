@@ -29,3 +29,4 @@ Após 3 tentativas falhas, a mensagem inválida sai da fila principal e vai para
 ![DLQ](img/05-dlq.png)
 
 Vídeo (até 3 min): a fila no ar, os dois consumidores dividindo as mensagens, e a mensagem inválida voltando pelo visibility timeout e indo para a DLQ.
+![Vídeo](video/video_mensageria.mp4)
